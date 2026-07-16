@@ -1,0 +1,2 @@
+# NextoCoin.iop
+CC
